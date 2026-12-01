@@ -1,6 +1,13 @@
 {
   "episodes": [
     {
+      "id": "aee-aee-2731-how-to-tell-self-deprecating-st-aaa02d",
+      "show": "All Ears English",
+      "title": "AEE 2731: How to Tell Self Deprecating Stories in English with Martin Johnston",
+      "date": "2026-12-01",
+      "file": "episodes/aee-aee-2731-how-to-tell-self-deprecating-st-aaa02d.json"
+    },
+    {
       "id": "aee-aee-making-friends-in-english-part-1-how-ef14bc",
       "show": "All Ears English",
       "title": "AEE: Making Friends in English Part 1: How to Talk to Strangers",
@@ -412,13 +419,6 @@
       "title": "AEE 2683: Let’s Clean Out the Pantry! Ways To Describe Old, Rotting Food",
       "date": "2026-09-08",
       "file": "episodes/aee-aee-2683-let-s-clean-out-the-pantry-ways-281cc9.json"
-    },
-    {
-      "id": "aee-aee-2682-is-this-episode-unreal-64e4b8",
-      "show": "All Ears English",
-      "title": "AEE 2682: Is This Episode Unreal?",
-      "date": "2026-09-07",
-      "file": "episodes/aee-aee-2682-is-this-episode-unreal-64e4b8.json"
     }
   ]
 }
