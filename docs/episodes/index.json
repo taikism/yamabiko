@@ -1,6 +1,13 @@
 {
   "episodes": [
     {
+      "id": "aee-aee-2732-that-is-too-cute-how-to-add-ext-7d6b6c",
+      "show": "All Ears English",
+      "title": "AEE 2732: That Is Too Cute! How to Add Extra Energy to Your Reactions",
+      "date": "2026-12-02",
+      "file": "episodes/aee-aee-2732-that-is-too-cute-how-to-add-ext-7d6b6c.json"
+    },
+    {
       "id": "aee-aee-2731-how-to-tell-self-deprecating-st-aaa02d",
       "show": "All Ears English",
       "title": "AEE 2731: How to Tell Self Deprecating Stories in English with Martin Johnston",
@@ -412,13 +419,6 @@
       "title": "AEE 2684: Intimidated by Classic Literature? 3 Tips to Overcome It With Rebecca Schinsky",
       "date": "2026-09-09",
       "file": "episodes/aee-aee-2684-intimidated-by-classic-literatu-5b79f2.json"
-    },
-    {
-      "id": "aee-aee-2683-let-s-clean-out-the-pantry-ways-281cc9",
-      "show": "All Ears English",
-      "title": "AEE 2683: Let’s Clean Out the Pantry! Ways To Describe Old, Rotting Food",
-      "date": "2026-09-08",
-      "file": "episodes/aee-aee-2683-let-s-clean-out-the-pantry-ways-281cc9.json"
     }
   ]
 }
