@@ -1,6 +1,13 @@
 {
   "episodes": [
     {
+      "id": "aee-aee-2735-twist-tear-peel-or-pop-fb1a7f",
+      "show": "All Ears English",
+      "title": "AEE 2735: Twist, Tear, Peel, or Pop?",
+      "date": "2026-12-08",
+      "file": "episodes/aee-aee-2735-twist-tear-peel-or-pop-fb1a7f.json"
+    },
+    {
       "id": "aee-aee-phrases-that-will-help-your-english-52c416",
       "show": "All Ears English",
       "title": "AEE: Phrases That Will Help Your English Vocabulary Take Off",
@@ -412,13 +419,6 @@
       "title": "AEE 2686: Joke, Pun, or Prank? What’s the Difference?",
       "date": "2026-09-14",
       "file": "episodes/aee-aee-2686-joke-pun-or-prank-what-s-the-di-5c32c7.json"
-    },
-    {
-      "id": "aee-aee-are-you-cooking-or-are-you-cooked-f3825c",
-      "show": "All Ears English",
-      "title": "AEE: Are You Cooking or Are You Cooked?",
-      "date": "2026-09-12",
-      "file": "episodes/aee-aee-are-you-cooking-or-are-you-cooked-f3825c.json"
     }
   ]
 }
