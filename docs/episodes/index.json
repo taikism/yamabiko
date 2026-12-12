@@ -1,6 +1,13 @@
 {
   "episodes": [
     {
+      "id": "aee-aee-don-t-have-common-interests-how-to-s-f8593e",
+      "show": "All Ears English",
+      "title": "AEE: Don't Have Common Interests? How to Save the Connection!",
+      "date": "2026-12-12",
+      "file": "episodes/aee-aee-don-t-have-common-interests-how-to-s-f8593e.json"
+    },
+    {
       "id": "aee-aee-2737-making-friends-in-english-part-ada2fc",
       "show": "All Ears English",
       "title": "AEE 2737: Making Friends in English Part 2: How to Move From Small Talk to Friendship",
@@ -412,13 +419,6 @@
       "title": "AEE 2688: Come in Guns Blazing With These English Idioms",
       "date": "2026-09-16",
       "file": "episodes/aee-aee-2688-come-in-guns-blazing-with-these-1aef15.json"
-    },
-    {
-      "id": "aee-aee-2687-learn-english-anywhere-anytime-3c0404",
-      "show": "All Ears English",
-      "title": "AEE 2687: Learn English Anywhere, Anytime, With Anyone",
-      "date": "2026-09-15",
-      "file": "episodes/aee-aee-2687-learn-english-anywhere-anytime-3c0404.json"
     }
   ]
 }
