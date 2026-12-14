@@ -1,6 +1,13 @@
 {
   "episodes": [
     {
+      "id": "aee-aee-2738-should-you-say-speak-or-speak-o-b67349",
+      "show": "All Ears English",
+      "title": "AEE 2738: Should You Say Speak or Speak Out?",
+      "date": "2026-12-14",
+      "file": "episodes/aee-aee-2738-should-you-say-speak-or-speak-o-b67349.json"
+    },
+    {
       "id": "aee-aee-don-t-have-common-interests-how-to-s-f8593e",
       "show": "All Ears English",
       "title": "AEE: Don't Have Common Interests? How to Save the Connection!",
@@ -412,13 +419,6 @@
       "title": "AEE 2689: Don’t Want to Sound Harsh? Soften the Blow with These Phrases",
       "date": "2026-09-17",
       "file": "episodes/aee-aee-2689-don-t-want-to-sound-harsh-softe-1aef34.json"
-    },
-    {
-      "id": "aee-aee-2688-come-in-guns-blazing-with-these-1aef15",
-      "show": "All Ears English",
-      "title": "AEE 2688: Come in Guns Blazing With These English Idioms",
-      "date": "2026-09-16",
-      "file": "episodes/aee-aee-2688-come-in-guns-blazing-with-these-1aef15.json"
     }
   ]
 }
