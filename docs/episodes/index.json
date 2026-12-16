@@ -1,6 +1,13 @@
 {
   "episodes": [
     {
+      "id": "aee-aee-2740-you-ll-really-get-into-this-epi-18225e",
+      "show": "All Ears English",
+      "title": "AEE 2740: You'll REALLY Get Into This Episode",
+      "date": "2026-12-16",
+      "file": "episodes/aee-aee-2740-you-ll-really-get-into-this-epi-18225e.json"
+    },
+    {
       "id": "aee-aee-2739-is-being-an-influencer-a-real-j-9b6a7b",
       "show": "All Ears English",
       "title": "AEE 2739: Is Being an Influencer a Real Job?",
@@ -412,13 +419,6 @@
       "title": "AEE 2690: 3 Strange Things Americans Do with Pronunciation with Michael from Happy English",
       "date": "2026-09-21",
       "file": "episodes/aee-aee-2690-3-strange-things-americans-do-w-62e7fc.json"
-    },
-    {
-      "id": "aee-aee-does-this-content-make-you-feel-cont-aa4ce9",
-      "show": "All Ears English",
-      "title": "AEE: Does This Content Make You Feel Content?",
-      "date": "2026-09-19",
-      "file": "episodes/aee-aee-does-this-content-make-you-feel-cont-aa4ce9.json"
     }
   ]
 }
