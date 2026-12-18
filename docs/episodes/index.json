@@ -1,6 +1,13 @@
 {
   "episodes": [
     {
+      "id": "aee-aee-2741-want-to-get-more-bang-for-your-0c79f8",
+      "show": "All Ears English",
+      "title": "AEE 2741: Want to Get More Bang For Your Buck?",
+      "date": "2026-12-17",
+      "file": "episodes/aee-aee-2741-want-to-get-more-bang-for-your-0c79f8.json"
+    },
+    {
       "id": "aee-aee-2740-you-ll-really-get-into-this-epi-18225e",
       "show": "All Ears English",
       "title": "AEE 2740: You'll REALLY Get Into This Episode",
@@ -412,13 +419,6 @@
       "title": "AEE 2691: 3 Tips to Master Past Subjunctive Grammar",
       "date": "2026-09-22",
       "file": "episodes/aee-aee-2691-3-tips-to-master-past-subjuncti-c90c8b.json"
-    },
-    {
-      "id": "aee-aee-2690-3-strange-things-americans-do-w-62e7fc",
-      "show": "All Ears English",
-      "title": "AEE 2690: 3 Strange Things Americans Do with Pronunciation with Michael from Happy English",
-      "date": "2026-09-21",
-      "file": "episodes/aee-aee-2690-3-strange-things-americans-do-w-62e7fc.json"
     }
   ]
 }
