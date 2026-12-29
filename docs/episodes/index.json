@@ -1,6 +1,13 @@
 {
   "episodes": [
     {
+      "id": "aee-aee-2746-how-much-should-you-tip-in-the-6e842b",
+      "show": "All Ears English",
+      "title": "AEE 2746: How Much Should You Tip in the U.S.?",
+      "date": "2026-12-28",
+      "file": "episodes/aee-aee-2746-how-much-should-you-tip-in-the-6e842b.json"
+    },
+    {
       "id": "aee-aee-let-esther-bruhl-cure-your-pronuncia-6846a2",
       "show": "All Ears English",
       "title": "AEE: Let Esther Bruhl Cure Your Pronunciation Woes",
@@ -412,13 +419,6 @@
       "title": "AEE 2697: Do You Follow the Five-Second Rule?",
       "date": "2026-10-01",
       "file": "episodes/aee-aee-2697-do-you-follow-the-five-second-r-a2a759.json"
-    },
-    {
-      "id": "aee-aee-2696-hate-homework-how-to-connect-ab-4dc10b",
-      "show": "All Ears English",
-      "title": "AEE 2696: Hate Homework? How to Connect About it in English",
-      "date": "2026-09-30",
-      "file": "episodes/aee-aee-2696-hate-homework-how-to-connect-ab-4dc10b.json"
     }
   ]
 }
